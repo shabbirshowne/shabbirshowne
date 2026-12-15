@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="SHOWNE - Aspiring Business Analyst, researcher &amp; content creator" src="profile/cards/header-dark.svg" width="100%">
+  <img alt="SHOWNE - Aspiring Business Analyst, Researcher &amp; Content Creator" src="profile/cards/header-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -46,21 +46,10 @@
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg">
   <img alt="InstaLens" src="profile/cards/project-0-dark.svg" width="49%">
 </picture></a>
-<a href="https://shabbirshowne.com"><picture>
+<a href="https://doi.org/10.5281/zenodo.22934713"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-  <img alt="shabbirshowne.com" src="profile/cards/project-1-dark.svg" width="49%">
-</picture></a>
-
-<a href="https://doi.org/10.5281/zenodo.22934713"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-  <img alt="SBGD-2026-Sustainable-Finance" src="profile/cards/project-2-dark.svg" width="49%">
-</picture></a>
-<a href="https://github.com/shabbirshowne"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="AIU-Campus-Mobility-Study" src="profile/cards/project-3-dark.svg" width="49%">
+  <img alt="SBGD-2026-Sustainable-Finance" src="profile/cards/project-1-dark.svg" width="49%">
 </picture></a>
 
 <a href="https://instagram.com/shabbir_showne"><picture>
