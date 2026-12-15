@@ -3,12 +3,7 @@
   "headerName": "SHOWNE",
   "role": "Aspiring Business Analyst, Researcher & Content Creator",
   "location": "Alor Setar, Malaysia",
-  "website": "shabbirshowne.com",
-  "highlights": [
-    "Business Analytics",
-    "Sustainable Finance",
-    "Digital Content"
-  ],
+  "website": "shabbirshowne.com"
   "aboutCommits": [
     {
       "message": "shipping InstaLens, a browser-based Instagram ratio and non-follower checker",
