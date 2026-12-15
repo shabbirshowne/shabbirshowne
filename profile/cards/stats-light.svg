@@ -21,27 +21,9 @@
     .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
     .text-main { fill: #1E0B0C; }
     .text-muted { fill: #7A5E5A; }
-    @keyframes sqShimmer {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.72; transform: scale(0.92); }
-    }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
-    }
-    .sq {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: sqShimmer 4.5s ease-in-out infinite;
-    }
-    .pulse-dot {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: dotPulse 3s ease-in-out infinite;
-    }
     
     @media (prefers-reduced-motion: reduce) {
-      .sq, .pulse-dot, * {
+      * {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -52,22 +34,22 @@
   
     <text class="text-muted" x="36" y="38" font-size="14" font-weight="700">GITHUB STATS</text>
     
-    <rect class="sq" x="56" y="238" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.00s"/>
-<rect class="sq" x="56" y="218" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.10s"/>
-<rect class="sq" x="56" y="198" width="56" height="16" rx="4" fill="#F08A80" style="animation-delay:0.20s"/>
+    <rect x="56" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
+<rect x="56" y="218" width="56" height="16" rx="4" fill="#F7C6BF"/>
+<rect x="56" y="198" width="56" height="16" rx="4" fill="#F08A80"/>
 <text class="text-main" x="84" y="188" text-anchor="middle" font-size="16" font-weight="700">10</text>
 <text class="text-muted" x="84" y="286" text-anchor="middle" font-size="13">Commits</text>
-<rect class="sq" x="160" y="238" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.20s"/>
+<rect x="160" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <text class="text-main" x="188" y="228" text-anchor="middle" font-size="16" font-weight="700">0</text>
 <text class="text-muted" x="188" y="286" text-anchor="middle" font-size="13">PRs</text>
-<rect class="sq" x="264" y="238" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.40s"/>
+<rect x="264" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <text class="text-main" x="292" y="228" text-anchor="middle" font-size="16" font-weight="700">0</text>
 <text class="text-muted" x="292" y="286" text-anchor="middle" font-size="13">Issues</text>
-<rect class="sq" x="368" y="238" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.60s"/>
+<rect x="368" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <text class="text-main" x="396" y="228" text-anchor="middle" font-size="16" font-weight="700">1</text>
 <text class="text-muted" x="396" y="286" text-anchor="middle" font-size="13">Stars</text>
-<rect class="sq" x="472" y="238" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.80s"/>
-<rect class="sq" x="472" y="218" width="56" height="16" rx="4" fill="#F7C6BF" style="animation-delay:0.90s"/>
+<rect x="472" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
+<rect x="472" y="218" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <text class="text-main" x="500" y="208" text-anchor="middle" font-size="16" font-weight="700">3</text>
 <text class="text-muted" x="500" y="286" text-anchor="middle" font-size="13">Repos</text>
   

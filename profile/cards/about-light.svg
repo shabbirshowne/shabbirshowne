@@ -21,27 +21,9 @@
     .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
     .text-main { fill: #1E0B0C; }
     .text-muted { fill: #7A5E5A; }
-    @keyframes sqShimmer {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.72; transform: scale(0.92); }
-    }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
-    }
-    .sq {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: sqShimmer 4.5s ease-in-out infinite;
-    }
-    .pulse-dot {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: dotPulse 3s ease-in-out infinite;
-    }
     
     @media (prefers-reduced-motion: reduce) {
-      .sq, .pulse-dot, * {
+      * {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -53,7 +35,7 @@
     <text class="text-muted" x="48" y="40" font-size="14" font-weight="700">$ git log --graph --oneline</text>
     <line x1="54" y1="74" x2="54" y2="166" stroke="#EAD3CC" stroke-width="2"/>
     
-      <rect class="pulse-dot" x="48" y="68" width="12" height="12" rx="3" fill="#E1141A" style="animation-delay:0.00s"/>
+      <rect x="48" y="68" width="12" height="12" rx="3" fill="#E1141A"/>
       <text x="76" y="78" font-size="14">
         <tspan fill="#E1141A" font-weight="700">32f4276</tspan> <tspan fill="#E1141A" font-weight="700">(HEAD -&gt; main)</tspan>
         <tspan class="text-main"> shipping InstaLens, a browser-based Instagram ratio and non-follower checker</tspan>
@@ -61,7 +43,7 @@
       </text>
     
 
-      <rect class="pulse-dot" x="48" y="112" width="12" height="12" rx="3" fill="#F08A80" style="animation-delay:0.35s"/>
+      <rect x="48" y="112" width="12" height="12" rx="3" fill="#F08A80"/>
       <text x="76" y="122" font-size="14">
         <tspan fill="#E1141A" font-weight="700">f3ea9e9</tspan>
         <tspan class="text-main"> published sustainable finance research in SBGD 2026 (DOI: 10.5281/zenodo.22934713)</tspan>
@@ -69,7 +51,7 @@
       </text>
     
 
-      <rect class="pulse-dot" x="48" y="156" width="12" height="12" rx="3" fill="#F08A80" style="animation-delay:0.70s"/>
+      <rect x="48" y="156" width="12" height="12" rx="3" fill="#F08A80"/>
       <text x="76" y="166" font-size="14">
         <tspan fill="#E1141A" font-weight="700">2c4bb41</tspan>
         <tspan class="text-main"> co-founded Angels Glyph, a branding and digital identity venture</tspan>
