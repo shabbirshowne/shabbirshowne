@@ -214,27 +214,9 @@ function svgShell(width, height, theme, fontCss, extraCss, body) {
     .card-bg { fill: ${pal.card}; stroke: ${pal.border}; stroke-width: 1.5; }
     .text-main { fill: ${pal.text}; }
     .text-muted { fill: ${pal.muted}; }
-    @keyframes sqShimmer {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.72; transform: scale(0.92); }
-    }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
-    }
-    .sq {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: sqShimmer 4.5s ease-in-out infinite;
-    }
-    .pulse-dot {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: dotPulse 3s ease-in-out infinite;
-    }
     ${extraCss}
     @media (prefers-reduced-motion: reduce) {
-      .sq, .pulse-dot, * {
+      * {
         animation: none !important;
         opacity: 1 !important;
         transform: none !important;
@@ -275,23 +257,27 @@ async function renderHeader(theme) {
       }
       const xPos = startX + c * cell;
       const yPos = startY + r * cell;
-      const delay = (c * 0.07 + r * 0.04).toFixed(2);
-      const seed = (r * 37 + c * 13) % 7;
-      const fill = isOn
-        ? pal.squares[3]
-        : seed === 0
-          ? pal.squares[1]
-          : pal.squares[0];
-      rects.push(
-        `<rect class="sq" x="${xPos}" y="${yPos}" width="${cell - 4}" height="${cell - 4}" rx="4" fill="${fill}" style="animation-delay:${delay}s"/>`
-      );
+      if (isOn) {
+        rects.push(
+          `<rect x="${xPos}" y="${yPos}" width="${cell - 4}" height="${cell - 4}" rx="4" fill="${pal.squares[3]}"/>`
+        );
+      } else {
+        const hash = (r * 73 + c * 31 + r * c * 17) % 100;
+        const fill = hash < 12 ? pal.squares[2] : hash < 35 ? pal.squares[1] : pal.squares[0];
+        const dur = (1.6 + (hash % 18) * 0.12).toFixed(2);
+        const delay = (-((hash % 25) * 0.14)).toFixed(2);
+        rects.push(
+          `<rect class="noise-sq" x="${xPos}" y="${yPos}" width="${cell - 4}" height="${cell - 4}" rx="4" fill="${fill}" style="animation-duration:${dur}s;animation-delay:${delay}s"/>`
+        );
+      }
     }
   }
 
-  const pills = (config.highlights || []).map((label, i) => {
+  const highlights = config.highlights || [];
+  const pills = highlights.map((label, i) => {
     const pw = 200;
     const gap = 16;
-    const totalW = config.highlights.length * pw + (config.highlights.length - 1) * gap;
+    const totalW = highlights.length * pw + (highlights.length - 1) * gap;
     const px = Math.round((1280 - totalW) / 2 + i * (pw + gap));
     return `
       <rect x="${px}" y="346" width="${pw}" height="32" rx="8" fill="${pal.squares[0]}" stroke="${pal.border}"/>
@@ -306,8 +292,20 @@ async function renderHeader(theme) {
     <text class="text-muted" x="640" y="324" text-anchor="middle" font-size="15">${esc(subtitle)}</text>
     ${pills.join("\n    ")}
   `;
-  const allText = config.role + subtitle + (config.highlights || []).join("");
-  return svgShell(1280, 404, theme, await buildFontCss(allText), "", body);
+  const noiseCss = `
+    @keyframes noiseFlicker {
+      0%, 100% { opacity: 0.35; }
+      25% { opacity: 0.95; }
+      50% { opacity: 0.25; }
+      75% { opacity: 0.85; }
+    }
+    .noise-sq {
+      animation: noiseFlicker 2.4s steps(2, end) infinite;
+    }
+  `;
+  const allText = config.role + subtitle + highlights.join("");
+  const headerHeight = highlights.length > 0 ? 404 : 362;
+  return svgShell(1280, headerHeight, theme, await buildFontCss(allText), noiseCss, body);
 }
 
 async function renderAbout(theme) {
@@ -320,10 +318,9 @@ async function renderAbout(theme) {
   commits.forEach((c, i) => {
     const y = topY + i * lineH;
     const hash = shortHash(c.message + c.date);
-    const delay = (i * 0.35).toFixed(2);
     const headTag = i === 0 ? ` <tspan fill="${pal.squares[3]}" font-weight="700">(HEAD -&gt; main)</tspan>` : "";
     rows.push(`
-      <rect class="pulse-dot" x="48" y="${y - 10}" width="12" height="12" rx="3" fill="${i === 0 ? pal.squares[3] : pal.squares[2]}" style="animation-delay:${delay}s"/>
+      <rect x="48" y="${y - 10}" width="12" height="12" rx="3" fill="${i === 0 ? pal.squares[3] : pal.squares[2]}"/>
       <text x="76" y="${y}" font-size="14">
         <tspan fill="${pal.squares[3]}" font-weight="700">${hash}</tspan>${headTag}
         <tspan class="text-main"> ${esc(c.message)}</tspan>
@@ -362,11 +359,10 @@ async function renderStack(theme) {
     rowTools.forEach((tool, col) => {
       const x = rowStartX + col * (tileW + gapX);
       const y = startY + row * (tileH + gapY);
-      const delay = (col * 0.15 + row * 0.25).toFixed(2);
       const dPath = getIconPath(tool);
       tiles.push(`
         <g>
-          <rect class="sq" x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="12" fill="${pal.squares[0]}" stroke="${pal.border}" stroke-width="1.2" style="animation-delay:${delay}s"/>
+          <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="12" fill="${pal.squares[0]}" stroke="${pal.border}" stroke-width="1.2"/>
           <g transform="translate(${x + tileW / 2 - 18}, ${y + 20}) scale(1.5)">
             <path d="${dPath}" fill="${pal.squares[3]}"/>
           </g>
@@ -405,10 +401,9 @@ async function renderStats(theme) {
     const count = item.val === 0 ? 1 : Math.min(maxBlocks, Math.max(1, Math.round(Math.log10(item.val + 1) * 3.2)));
     for (let b = 0; b < count; b++) {
       const y = baseY - (b + 1) * 20;
-      const delay = (colIdx * 0.2 + b * 0.1).toFixed(2);
       const shadeIdx = Math.min(4, Math.max(1, Math.ceil(((b + 1) / maxBlocks) * 4)));
       blocks.push(
-        `<rect class="sq" x="${x}" y="${y}" width="56" height="16" rx="4" fill="${pal.squares[shadeIdx]}" style="animation-delay:${delay}s"/>`
+        `<rect x="${x}" y="${y}" width="56" height="16" rx="4" fill="${pal.squares[shadeIdx]}"/>`
       );
     }
     const labelY = baseY - count * 20 - 10;
@@ -458,9 +453,8 @@ async function renderLanguages(theme) {
   cells.slice(0, 100).forEach((c, idx) => {
     const r = Math.floor(idx / 10);
     const col = idx % 10;
-    const delay = ((r + col) * 0.12).toFixed(2);
     grid.push(
-      `<rect class="sq" x="${startX + col * size}" y="${startY + r * size}" width="17" height="17" rx="3" fill="${c.color}" style="animation-delay:${delay}s"/>`
+      `<rect x="${startX + col * size}" y="${startY + r * size}" width="17" height="17" rx="3" fill="${c.color}"/>`
     );
   });
 
@@ -514,9 +508,8 @@ async function renderStreak(theme) {
       } else if (c >= 1) {
         fill = pal.squares[1];
       }
-      const delay = (wi * 0.05 + di * 0.05).toFixed(2);
       rects.push(
-        `<rect class="sq" x="${(startX + wi * step).toFixed(1)}" y="${startY + di * step}" width="12.5" height="12.5" rx="2.5" fill="${fill}" style="animation-delay:${delay}s"/>`
+        `<rect x="${(startX + wi * step).toFixed(1)}" y="${startY + di * step}" width="12.5" height="12.5" rx="2.5" fill="${fill}"/>`
       );
     });
   });
@@ -566,7 +559,7 @@ async function renderProjectCard(project, index, theme) {
 
   const body = `
     <text class="text-main" x="36" y="44" font-size="18" font-weight="700">${esc(project.name)}</text>
-    <circle class="pulse-dot" cx="516" cy="39" r="5" fill="${pal.squares[3]}"/>
+    <circle cx="516" cy="39" r="5" fill="${pal.squares[3]}"/>
     <text class="text-muted" x="528" y="44" font-size="13">${esc(project.language)}</text>
     <text class="text-muted" x="36" y="80" font-size="13.5">${esc(descLines[0] || "")}</text>
     <text class="text-muted" x="36" y="102" font-size="13.5">${esc(descLines[1] || "")}</text>
@@ -592,10 +585,9 @@ async function renderFooter(theme) {
   const pal = config.colors[theme];
   const squares = [];
   for (let i = 0; i < 24; i++) {
-    const delay = (i * 0.12).toFixed(2);
     const fill = i < 6 ? pal.squares[1] : i < 14 ? pal.squares[2] : pal.squares[3];
     squares.push(
-      `<rect class="sq" x="${290 + i * 24}" y="44" width="18" height="18" rx="3.5" fill="${fill}" style="animation-delay:${delay}s"/>`
+      `<rect x="${290 + i * 24}" y="44" width="18" height="18" rx="3.5" fill="${fill}"/>`
     );
   }
   const body = `
