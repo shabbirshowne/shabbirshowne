@@ -3,22 +3,24 @@
   "headerName": "SHOWNE",
   "role": "Aspiring Business Analyst, researcher & content creator",
   "location": "Alor Setar, Malaysia",
+  "website": "shabbirshowne.com",
+  "highlights": [
+    "Business Analytics",
+    "Sustainable Finance",
+    "Digital Content"
+  ],
   "aboutCommits": [
     {
       "message": "shipping InstaLens, a browser-based Instagram ratio and non-follower checker",
       "date": "2026-12"
     },
     {
-      "message": "conducting empirical campus mobility & carbon reduction analysis at AIU",
-      "date": "2026-12"
-    },
-    {
       "message": "published sustainable finance research in SBGD 2026 (DOI: 10.5281/zenodo.22934713)",
-      "date": "2026-09"
+      "date": "2026-05"
     },
     {
-      "message": "launched shabbirshowne.com and built analytics & web tools",
-      "date": "2026-11"
+      "message": "co-founded Angels Glyph, a branding and digital identity venture",
+      "date": "2025-11"
     }
   ],
   "stack": [
@@ -26,9 +28,17 @@
     "R",
     "SQL",
     "Excel",
+    "Power BI",
+    "Tableau",
+    "Looker",
+    "SAS",
+    "KNIME",
+    "Jupyter",
+    "Google Analytics",
+    "SPSS",
     "Cloudflare",
     "WordPress",
-    "Notion"
+    "Canva"
   ],
   "projects": [
     {
@@ -39,26 +49,12 @@
       "tags": ["Analytics", "Tool", "Web"]
     },
     {
-      "name": "shabbirshowne.com",
-      "url": "https://shabbirshowne.com",
-      "description": "Personal portfolio, business analytics insights, and academic archive.",
-      "language": "HTML",
-      "tags": ["Portfolio", "Insights", "Cloudflare"]
-    },
-    {
       "name": "SBGD-2026-Sustainable-Finance",
       "url": "https://doi.org/10.5281/zenodo.22934713",
       "description": "Comparative evaluation of sustainable finance performance of banks and NBFIs (2021-2025).",
       "language": "Python",
       "tags": ["Research", "Finance", "Data"]
     },
-    {
-      "name": "AIU-Campus-Mobility-Study",
-      "url": "https://github.com/shabbirshowne",
-      "description": "Empirical analysis of student travel patterns and smart bicycle sharing carbon reduction.",
-      "language": "Python",
-      "tags": ["Analytics", "Sustainability", "Study"]
-    }
   ],
   "links": [
     {
