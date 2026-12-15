@@ -299,7 +299,7 @@ async function renderHeader(theme) {
     `;
   });
 
-  const subtitle = `${config.location}  ·  ${config.website}  ·  ORCID: ${config.orcid}`;
+  const subtitle = [config.location, config.website].filter(Boolean).join("  ·  ");
   const body = `
     ${rects.join("\n    ")}
     <text class="text-main" x="640" y="294" text-anchor="middle" font-size="22" font-weight="700">${esc(config.role)}</text>
@@ -332,13 +332,14 @@ async function renderAbout(theme) {
     `);
   });
 
+  const height = topY + (commits.length - 1) * lineH + 44;
   const body = `
     <text class="text-muted" x="48" y="40" font-size="14" font-weight="700">$ git log --graph --oneline</text>
     <line x1="54" y1="74" x2="54" y2="${topY + (commits.length - 1) * lineH}" stroke="${pal.border}" stroke-width="2"/>
     ${rows.join("\n")}
   `;
   const allText = commits.map((c) => c.message + c.date).join("") + "$ git log --graph --oneline (HEAD -> main)";
-  return svgShell(1280, 270, theme, await buildFontCss(allText), "", body);
+  return svgShell(1280, height, theme, await buildFontCss(allText), "", body);
 }
 
 async function renderStack(theme) {
@@ -349,29 +350,32 @@ async function renderStack(theme) {
   const tileH = 112;
   const gapX = 16;
   const gapY = 16;
-  const startX = 48;
   const startY = 64;
   const tiles = [];
-
-  tools.forEach((tool, i) => {
-    const col = i % cols;
-    const row = Math.floor(i / cols);
-    const x = startX + col * (tileW + gapX);
-    const y = startY + row * (tileH + gapY);
-    const delay = (col * 0.15 + row * 0.25).toFixed(2);
-    const dPath = getIconPath(tool);
-    tiles.push(`
-      <g>
-        <rect class="sq" x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="12" fill="${pal.squares[0]}" stroke="${pal.border}" stroke-width="1.2" style="animation-delay:${delay}s"/>
-        <g transform="translate(${x + tileW / 2 - 18}, ${y + 20}) scale(1.5)">
-          <path d="${dPath}" fill="${pal.squares[3]}"/>
-        </g>
-        <text class="text-main" x="${x + tileW / 2}" y="${y + 88}" text-anchor="middle" font-size="12" font-weight="700">${esc(tool)}</text>
-      </g>
-    `);
-  });
-
   const totalRows = Math.ceil(tools.length / cols);
+
+  for (let row = 0; row < totalRows; row++) {
+    const rowTools = tools.slice(row * cols, (row + 1) * cols);
+    const rowWidth = rowTools.length * tileW + (rowTools.length - 1) * gapX;
+    const rowStartX = Math.round((1280 - rowWidth) / 2);
+
+    rowTools.forEach((tool, col) => {
+      const x = rowStartX + col * (tileW + gapX);
+      const y = startY + row * (tileH + gapY);
+      const delay = (col * 0.15 + row * 0.25).toFixed(2);
+      const dPath = getIconPath(tool);
+      tiles.push(`
+        <g>
+          <rect class="sq" x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="12" fill="${pal.squares[0]}" stroke="${pal.border}" stroke-width="1.2" style="animation-delay:${delay}s"/>
+          <g transform="translate(${x + tileW / 2 - 18}, ${y + 20}) scale(1.5)">
+            <path d="${dPath}" fill="${pal.squares[3]}"/>
+          </g>
+          <text class="text-main" x="${x + tileW / 2}" y="${y + 88}" text-anchor="middle" font-size="11.5" font-weight="700">${esc(tool)}</text>
+        </g>
+      `);
+    });
+  }
+
   const height = startY + totalRows * tileH + (totalRows - 1) * gapY + 28;
   const body = `
     <text class="text-muted" x="48" y="40" font-size="14" font-weight="700">STACK &amp; TOOLS</text>
@@ -631,6 +635,19 @@ function pictureTag(name, alt, width) {
 </picture>`;
 }
 
+const projectPairs = [];
+for (let i = 0; i < config.projects.length; i += 2) {
+  const pair = config.projects
+    .slice(i, i + 2)
+    .map((p, offset) => `<a href="${p.url}">${pictureTag(`project-${i + offset}`, p.name, "49%")}</a>`)
+    .join("\n");
+  projectPairs.push(pair);
+}
+
+const linkTags = config.links
+  .map((l, i) => `<a href="${l.url}">${pictureTag(`link-${i}`, l.label, "23%")}</a>`)
+  .join("\n");
+
 const readme = `<div align="center">
 
 ${pictureTag("header", `${config.headerName} - ${config.role}`, "100%")}
@@ -646,16 +663,9 @@ ${pictureTag("streak", "Contribution calendar and streak", "100%")}
 
 ${pictureTag("projects-heading", "Featured projects", "100%")}
 
-<a href="${config.projects[0].url}">${pictureTag("project-0", config.projects[0].name, "49%")}</a>
-<a href="${config.projects[1].url}">${pictureTag("project-1", config.projects[1].name, "49%")}</a>
+${projectPairs.join("\n\n")}
 
-<a href="${config.projects[2].url}">${pictureTag("project-2", config.projects[2].name, "49%")}</a>
-<a href="${config.projects[3].url}">${pictureTag("project-3", config.projects[3].name, "49%")}</a>
-
-<a href="${config.links[0].url}">${pictureTag("link-0", config.links[0].label, "23%")}</a>
-<a href="${config.links[1].url}">${pictureTag("link-1", config.links[1].label, "23%")}</a>
-<a href="${config.links[2].url}">${pictureTag("link-2", config.links[2].label, "23%")}</a>
-<a href="${config.links[3].url}">${pictureTag("link-3", config.links[3].label, "23%")}</a>
+${linkTags}
 
 ${pictureTag("footer", "git push origin main - Everything up-to-date", "100%")}
 
