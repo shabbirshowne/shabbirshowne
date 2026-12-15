@@ -1,7 +1,7 @@
 {
   "username": "shabbirshowne",
   "headerName": "SHOWNE",
-  "role": "Aspiring Business Analyst, researcher & content creator",
+  "role": "Aspiring Business Analyst, Researcher & Content Creator",
   "location": "Alor Setar, Malaysia",
   "website": "shabbirshowne.com",
   "highlights": [
@@ -54,7 +54,7 @@
       "description": "Comparative evaluation of sustainable finance performance of banks and NBFIs (2021-2025).",
       "language": "Python",
       "tags": ["Research", "Finance", "Data"]
-    },
+    }
   ],
   "links": [
     {
