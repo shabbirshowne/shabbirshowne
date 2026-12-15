@@ -1,0 +1,97 @@
+{
+  "username": "shabbirshowne",
+  "headerName": "SHOWNE",
+  "role": "Aspiring Business Analyst, researcher & content creator",
+  "location": "Alor Setar, Malaysia",
+  "aboutCommits": [
+    {
+      "message": "shipping InstaLens, a browser-based Instagram ratio and non-follower checker",
+      "date": "2026-12"
+    },
+    {
+      "message": "conducting empirical campus mobility & carbon reduction analysis at AIU",
+      "date": "2026-12"
+    },
+    {
+      "message": "published sustainable finance research in SBGD 2026 (DOI: 10.5281/zenodo.22934713)",
+      "date": "2026-09"
+    },
+    {
+      "message": "launched shabbirshowne.com and built analytics & web tools",
+      "date": "2026-11"
+    }
+  ],
+  "stack": [
+    "Python",
+    "R",
+    "SQL",
+    "Excel",
+    "Cloudflare",
+    "WordPress",
+    "Notion"
+  ],
+  "projects": [
+    {
+      "name": "InstaLens",
+      "url": "https://github.com/shabbirshowne/InstaLens",
+      "description": "Browser-based Instagram follower ratio and non-follower analyzer.",
+      "language": "JavaScript",
+      "tags": ["Analytics", "Tool", "Web"]
+    },
+    {
+      "name": "shabbirshowne.com",
+      "url": "https://shabbirshowne.com",
+      "description": "Personal portfolio, business analytics insights, and academic archive.",
+      "language": "HTML",
+      "tags": ["Portfolio", "Insights", "Cloudflare"]
+    },
+    {
+      "name": "SBGD-2026-Sustainable-Finance",
+      "url": "https://doi.org/10.5281/zenodo.22934713",
+      "description": "Comparative evaluation of sustainable finance performance of banks and NBFIs (2021-2025).",
+      "language": "Python",
+      "tags": ["Research", "Finance", "Data"]
+    },
+    {
+      "name": "AIU-Campus-Mobility-Study",
+      "url": "https://github.com/shabbirshowne",
+      "description": "Empirical analysis of student travel patterns and smart bicycle sharing carbon reduction.",
+      "language": "Python",
+      "tags": ["Analytics", "Sustainability", "Study"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/shabbir_showne"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://facebook.com/shabbirshowne"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/showne"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:contact@shabbirshowne.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
