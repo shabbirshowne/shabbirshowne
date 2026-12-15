@@ -440,16 +440,5 @@
     <text class="text-main" x="640" y="294" text-anchor="middle" font-size="22" font-weight="700">Aspiring Business Analyst, Researcher &amp; Content Creator</text>
     <text class="text-muted" x="640" y="324" text-anchor="middle" font-size="15">Alor Setar, Malaysia  ·  shabbirshowne.com</text>
     
-      <rect x="324" y="346" width="200" height="32" rx="8" fill="#24100F" stroke="#2E1A1C"/>
-      <text class="text-main" x="424" y="367" text-anchor="middle" font-size="13" font-weight="700">Business Analytics</text>
-    
-    
-      <rect x="540" y="346" width="200" height="32" rx="8" fill="#24100F" stroke="#2E1A1C"/>
-      <text class="text-main" x="640" y="367" text-anchor="middle" font-size="13" font-weight="700">Sustainable Finance</text>
-    
-    
-      <rect x="756" y="346" width="200" height="32" rx="8" fill="#24100F" stroke="#2E1A1C"/>
-      <text class="text-main" x="856" y="367" text-anchor="middle" font-size="13" font-weight="700">Digital Content</text>
-    
   
 </svg>
