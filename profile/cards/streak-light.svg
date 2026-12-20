@@ -69,14 +69,14 @@
 <rect x="110.0" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="110.0" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="110.0" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="125.5" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
+<rect x="125.5" y="72" width="12.5" height="12.5" rx="2.5" fill="#F7C6BF"/>
 <rect x="125.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="125.5" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="125.5" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="125.5" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="125.5" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="125.5" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="141.0" y="72" width="12.5" height="12.5" rx="2.5" fill="#F7C6BF"/>
+<rect x="141.0" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="141.0" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="141.0" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="141.0" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
@@ -287,14 +287,14 @@
 <rect x="590.5" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="590.5" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="606.0" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="606.0" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
+<rect x="606.0" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F7C6BF"/>
 <rect x="606.0" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="606.0" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="606.0" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="606.0" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="606.0" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="621.5" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="621.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F7C6BF"/>
+<rect x="621.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="621.5" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="621.5" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="621.5" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
@@ -381,23 +381,17 @@
 <rect x="807.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="807.5" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="807.5" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="807.5" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
+<rect x="807.5" y="134" width="12.5" height="12.5" rx="2.5" fill="#E1141A"/>
 <rect x="807.5" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="807.5" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="823.0" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="823.0" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="823.0" y="103" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="823.0" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="823.0" y="134" width="12.5" height="12.5" rx="2.5" fill="#E1141A"/>
+<rect x="823.0" y="103" width="12.5" height="12.5" rx="2.5" fill="#9A0B10"/>
+<rect x="823.0" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#9A0B10"/>
+<rect x="823.0" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="823.0" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="823.0" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
 <rect x="838.5" y="72" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="838.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="838.5" y="103" width="12.5" height="12.5" rx="2.5" fill="#9A0B10"/>
-<rect x="838.5" y="118.5" width="12.5" height="12.5" rx="2.5" fill="#9A0B10"/>
-<rect x="838.5" y="134" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="838.5" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
-<rect x="838.5" y="165" width="12.5" height="12.5" rx="2.5" fill="#F1E2DD"/>
     <text class="text-muted" x="890" y="84" font-size="13">TOTAL CONTRIBUTIONS</text>
     <text class="text-main" x="890" y="114" font-size="28" font-weight="700">22</text>
     <text class="text-muted" x="890" y="154" font-size="13">LONGEST STREAK</text>
