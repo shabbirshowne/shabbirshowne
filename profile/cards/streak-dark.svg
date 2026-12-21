@@ -392,6 +392,7 @@
 <rect x="823.0" y="149.5" width="12.5" height="12.5" rx="2.5" fill="#24100F"/>
 <rect x="823.0" y="165" width="12.5" height="12.5" rx="2.5" fill="#24100F"/>
 <rect x="838.5" y="72" width="12.5" height="12.5" rx="2.5" fill="#24100F"/>
+<rect x="838.5" y="87.5" width="12.5" height="12.5" rx="2.5" fill="#24100F"/>
     <text class="text-muted" x="890" y="84" font-size="13">TOTAL CONTRIBUTIONS</text>
     <text class="text-main" x="890" y="114" font-size="28" font-weight="700">22</text>
     <text class="text-muted" x="890" y="154" font-size="13">LONGEST STREAK</text>
