@@ -38,20 +38,20 @@
 <rect x="56" y="218" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <rect x="56" y="198" width="56" height="16" rx="4" fill="#F08A80"/>
 <rect x="56" y="178" width="56" height="16" rx="4" fill="#F08A80"/>
-<text class="text-main" x="84" y="168" text-anchor="middle" font-size="16" font-weight="700">22</text>
+<text class="text-main" x="84" y="168" text-anchor="middle" font-size="16" font-weight="700">24</text>
 <text class="text-muted" x="84" y="286" text-anchor="middle" font-size="13">Commits</text>
 <rect x="160" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <text class="text-main" x="188" y="228" text-anchor="middle" font-size="16" font-weight="700">0</text>
 <text class="text-muted" x="188" y="286" text-anchor="middle" font-size="13">PRs</text>
 <rect x="264" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
-<text class="text-main" x="292" y="228" text-anchor="middle" font-size="16" font-weight="700">0</text>
+<text class="text-main" x="292" y="228" text-anchor="middle" font-size="16" font-weight="700">1</text>
 <text class="text-muted" x="292" y="286" text-anchor="middle" font-size="13">Issues</text>
 <rect x="368" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
-<text class="text-main" x="396" y="228" text-anchor="middle" font-size="16" font-weight="700">1</text>
+<text class="text-main" x="396" y="228" text-anchor="middle" font-size="16" font-weight="700">0</text>
 <text class="text-muted" x="396" y="286" text-anchor="middle" font-size="13">Stars</text>
 <rect x="472" y="238" width="56" height="16" rx="4" fill="#F7C6BF"/>
 <rect x="472" y="218" width="56" height="16" rx="4" fill="#F7C6BF"/>
-<text class="text-main" x="500" y="208" text-anchor="middle" font-size="16" font-weight="700">4</text>
+<text class="text-main" x="500" y="208" text-anchor="middle" font-size="16" font-weight="700">3</text>
 <text class="text-muted" x="500" y="286" text-anchor="middle" font-size="13">Repos</text>
   
 </svg>

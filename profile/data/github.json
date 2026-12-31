@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-30T09:12:43.471Z",
+  "fetchedAt": "2026-12-31T09:12:54.265Z",
   "avatarUrl": "https://avatars.githubusercontent.com/u/258574997?s=400&u=a48c3e03ca84a66d52e4e6dc42af66248689dbc7&v=4",
   "stats": {
-    "commits": 22,
+    "commits": 24,
     "prs": 0,
-    "issues": 0,
-    "stars": 1,
-    "repos": 4,
+    "issues": 1,
+    "stars": 0,
+    "repos": 3,
     "followers": 0
   },
   "calendar": {
-    "totalContributions": 28,
+    "totalContributions": 30,
     "weeks": [
       {
         "contributionDays": [
@@ -1172,7 +1172,7 @@
           },
           {
             "date": "2026-09-07",
-            "contributionCount": 2
+            "contributionCount": 1
           },
           {
             "date": "2026-09-08",
@@ -1693,6 +1693,10 @@
           {
             "date": "2026-12-30",
             "contributionCount": 0
+          },
+          {
+            "date": "2026-12-31",
+            "contributionCount": 3
           }
         ]
       }
@@ -1704,40 +1708,34 @@
     },
     "currentStreak": {
       "count": 1,
-      "start": "2026-12-29",
-      "end": "2026-12-29"
+      "start": "2026-12-31",
+      "end": "2026-12-31"
     }
   },
   "languages": [
     {
+      "name": "HTML",
+      "color": "#e34c26",
+      "size": 480164,
+      "pct": 54.10438805738064
+    },
+    {
       "name": "PHP",
       "color": "#4F5D95",
       "size": 219975,
-      "pct": 52.671717341021086
+      "pct": 24.786557848823122
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 111409,
-      "pct": 26.676228467988714
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "size": 83161,
-      "pct": 19.912411345819546
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "size": 1834,
-      "pct": 0.4391404914350843
+      "size": 186083,
+      "pct": 20.967641978327325
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 1255,
-      "pct": 0.3005023537355675
+      "pct": 0.14141211546890792
     }
   ]
 }
